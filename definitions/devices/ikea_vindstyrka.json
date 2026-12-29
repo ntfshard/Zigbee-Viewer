@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "match": {
+    "manufacturerName": "IKEA of Sweden",
+    "modelId": "VINDSTYRKA"
+  },
+  "name": "IKEA VINDSTYRKA (E2112)",
+  "endpoints": {
+    "1": {
+      "clusters": {
+        "0x0402": {
+          "bind": true,
+          "attributes": {
+            "0x0000": {
+              "name": "temperature",
+              "label": "Temperature",
+              "type": "int16",
+              "transform": { "scale": 0.01, "precision": 1 },
+              "unit": "°C",
+              "widget": "chart"
+            }
+          }
+        },
+        "0x0405": {
+          "bind": true,
+          "attributes": {
+            "0x0000": {
+              "name": "humidity",
+              "label": "Humidity",
+              "type": "uint16",
+              "transform": { "scale": 0.01, "precision": 1 },
+              "unit": "%",
+              "widget": "chart"
+            }
+          }
+        },
+        "0x042A": {
+          "bind": true,
+          "attributes": {
+            "0x0000": {
+              "name": "pm25",
+              "label": "PM2.5",
+              "type": "single",
+              "transform": { "precision": 0 },
+              "unit": "µg/m³",
+              "widget": "chart"
+            }
+          }
+        },
+        "0xFC7E": {
+          "name": "ikeaVoc",
+          "bind": true,
+          "attributes": {
+            "0x0000": {
+              "name": "vocIndex",
+              "label": "VOC Index",
+              "type": "single",
+              "transform": { "precision": 0 },
+              "unit": "idx",
+              "widget": "chart"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "clusters": {
+    "0x0000": {
+      "name": "basic",
+      "label": "Basic",
+      "attributes": {
+        "0x0004": { "name": "manufacturerName", "label": "Manufacturer", "type": "charStr", "widget": "value" },
+        "0x0005": { "name": "modelId", "label": "Model ID", "type": "charStr", "widget": "value" },
+        "0x0007": { "name": "powerSource", "label": "Power Source", "type": "enum8", "widget": "value" },
+        "0x4000": { "name": "swBuildId", "label": "SW Build ID", "type": "charStr", "widget": "value" }
+      }
+    },
+    "0x0402": {
+      "name": "temperatureMeasurement",
+      "label": "Temperature Measurement",
+      "attributes": {
+        "0x0000": {
+          "name": "measuredValue",
+          "label": "Temperature",
+          "type": "int16",
+          "transform": { "scale": 0.01, "precision": 1 },
+          "unit": "°C",
+          "widget": "chart"
+        }
+      }
+    },
+    "0x0405": {
+      "name": "relativeHumidityMeasurement",
+      "label": "Relative Humidity Measurement",
+      "attributes": {
+        "0x0000": {
+          "name": "measuredValue",
+          "label": "Humidity",
+          "type": "uint16",
+          "transform": { "scale": 0.01, "precision": 1 },
+          "unit": "%",
+          "widget": "chart"
+        }
+      }
+    },
+    "0x042A": {
+      "name": "pm25Measurement",
+      "label": "PM2.5 Measurement",
+      "attributes": {
+        "0x0000": {
+          "name": "measuredValue",
+          "label": "PM2.5",
+          "type": "single",
+          "transform": { "precision": 0 },
+          "unit": "µg/m³",
+          "widget": "chart"
+        }
+      }
+    }
+  }
+}

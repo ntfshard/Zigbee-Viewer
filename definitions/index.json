@@ -1,0 +1,9 @@
+{
+  "generatedAt": "2026-12-29T15:14:53.991Z",
+  "clusters": [
+    "clusters/common.json"
+  ],
+  "devices": [
+    "devices/ikea_vindstyrka.json"
+  ]
+}
